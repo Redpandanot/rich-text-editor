@@ -1,0 +1,478 @@
+.rte-pcf-host {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: min(720px, calc(100vw - 32px));
+}
+
+.rte-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  min-height: 420px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  color: #1e293b;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.rte-toolbar {
+  flex: 0 0 auto;
+  border-bottom: 1px solid #cbd5e1;
+  background: #f8fafc;
+  padding: 8px;
+}
+
+.rte-toolbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.rte-table-toolbar-row {
+  margin-top: 8px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 8px;
+}
+
+.rte-toolbar-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rte-toolbar-separator {
+  display: block;
+  width: 1px;
+  height: 24px;
+  margin-left: 4px;
+  background: #cbd5e1;
+}
+
+.rte-icon-button {
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #475569;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.rte-icon-button:hover:not(:disabled) {
+  border-color: #94a3b8;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.rte-icon-button:focus-visible {
+  border-color: #2563eb;
+  outline: 2px solid rgba(37, 99, 235, 0.2);
+  outline-offset: 1px;
+}
+
+.rte-icon-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.rte-icon-button.is-active {
+  border-color: #2563eb;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.rte-icon-button.with-text {
+  width: auto;
+  padding: 0 9px;
+}
+
+.rte-toolbar-button-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rte-toolbar-button-text {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.rte-editor-frame {
+  flex: 1 1 auto;
+  min-height: 340px;
+  overflow: auto;
+  background-color: #f7f9fc;
+  background-image:
+    linear-gradient(#edf2f7 1px, transparent 1px),
+    linear-gradient(90deg, #edf2f7 1px, transparent 1px);
+  background-size: 22px 22px;
+  padding: 16px;
+}
+
+.rte-editor-surface {
+  box-sizing: border-box;
+  min-height: 320px;
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 32px 40px;
+  color: #1e293b;
+  font-size: 16px;
+  line-height: 1.62;
+  outline: none;
+  box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+}
+
+.rte-editor-surface > *:first-child {
+  margin-top: 0;
+}
+
+.rte-editor-surface > *:last-child {
+  margin-bottom: 0;
+}
+
+.rte-editor-surface p {
+  margin: 0.8em 0;
+}
+
+.rte-editor-surface h1,
+.rte-editor-surface h2,
+.rte-editor-surface h3 {
+  margin: 1.2em 0 0.55em;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.rte-editor-surface h1 {
+  font-size: 32px;
+}
+
+.rte-editor-surface h2 {
+  font-size: 26px;
+}
+
+.rte-editor-surface h3 {
+  font-size: 21px;
+}
+
+.rte-editor-surface ul,
+.rte-editor-surface ol {
+  margin: 0.8em 0;
+  padding-left: 1.4em;
+}
+
+.rte-editor-surface li + li {
+  margin-top: 0.2em;
+}
+
+.rte-editor-surface blockquote {
+  margin: 1.2em 0;
+  border-left: 4px solid #2563eb;
+  padding: 0.25em 0 0.25em 16px;
+  color: #64748b;
+}
+
+.rte-editor-surface hr {
+  margin: 24px 0;
+  border: 0;
+  border-top: 1px solid #cbd5e1;
+}
+
+.rte-editor-surface a {
+  color: #2563eb;
+  text-decoration-thickness: 1.25px;
+  text-underline-offset: 2px;
+}
+
+.rte-editor-surface code {
+  border-radius: 5px;
+  background: #eef2ff;
+  padding: 0.15em 0.36em;
+  color: #3730a3;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9em;
+}
+
+.rte-editor-surface pre {
+  margin: 1.2em 0;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: #0f172a;
+  padding: 14px 16px;
+  color: #f8fafc;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9em;
+  line-height: 1.55;
+}
+
+.rte-editor-surface pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.rte-editor-surface img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0.95em 0;
+  border-radius: 6px;
+}
+
+.rte-resizable-image {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  line-height: 0;
+}
+
+.rte-resizable-image.is-selected {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+
+.rte-resizable-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0.95em 0;
+}
+
+.rte-image-resize-handle {
+  position: absolute;
+  right: -8px;
+  bottom: 10px;
+  width: 14px;
+  height: 14px;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  background: #2563eb;
+  box-shadow: 0 1px 8px rgba(15, 23, 42, 0.25);
+  cursor: nwse-resize;
+  opacity: 0;
+}
+
+.rte-image-resize-handle.is-visible {
+  opacity: 1;
+}
+
+.rte-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.55);
+  padding: 16px;
+}
+
+.rte-dialog {
+  width: min(560px, 100%);
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 28px 70px rgba(15, 23, 42, 0.26);
+}
+
+.rte-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 16px 20px;
+}
+
+.rte-dialog-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.rte-dialog-form {
+  display: grid;
+  gap: 14px;
+  padding: 18px 20px;
+}
+
+.rte-field {
+  display: grid;
+  gap: 8px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.rte-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 10px 12px;
+  color: #0f172a;
+  font: inherit;
+  font-weight: 400;
+  outline: none;
+}
+
+.rte-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16);
+}
+
+.rte-file-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 9px 12px;
+  color: #0f172a;
+  font: inherit;
+  font-weight: 400;
+}
+
+.rte-file-input::file-selector-button {
+  margin-right: 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #e2e8f0;
+  padding: 7px 10px;
+  color: #1e293b;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rte-file-input::file-selector-button:hover {
+  background: #cbd5e1;
+}
+
+.rte-error {
+  margin: 0;
+  border: 1px solid #fecdd3;
+  border-radius: 8px;
+  background: #fff1f2;
+  padding: 10px 12px;
+  color: #be123c;
+  font-size: 14px;
+}
+
+.rte-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.rte-primary-button,
+.rte-secondary-button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rte-primary-button {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.rte-primary-button:hover {
+  background: #1d4ed8;
+}
+
+.rte-primary-button:disabled,
+.rte-secondary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.rte-secondary-button {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.rte-secondary-button:hover {
+  background: #cbd5e1;
+}
+
+.rte-table {
+  width: 100%;
+  margin: 16px 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.rte-table-cell,
+.rte-table-header {
+  min-width: 1em;
+  border: 1px solid #cbd5e1;
+  padding: 8px 12px;
+  vertical-align: top;
+}
+
+.rte-table-header {
+  background: #f1f5f9;
+  font-weight: 700;
+  text-align: left;
+}
+
+.rte-editor-surface .selectedCell::after {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: rgba(37, 99, 235, 0.12);
+  content: "";
+}
+
+.rte-editor-surface .column-resize-handle {
+  position: absolute;
+  top: 0;
+  right: -2px;
+  bottom: -2px;
+  width: 4px;
+  background-color: #2563eb;
+  pointer-events: none;
+}
+
+.rte-editor-surface.resize-cursor {
+  cursor: col-resize;
+}
+
+@media (max-width: 640px) {
+  .rte-editor-frame {
+    padding: 10px;
+  }
+
+  .rte-editor-surface {
+    min-height: 300px;
+    padding: 22px 18px;
+  }
+
+  .rte-toolbar-separator {
+    display: none;
+  }
+}
